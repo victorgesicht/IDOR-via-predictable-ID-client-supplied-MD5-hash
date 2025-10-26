@@ -9,6 +9,14 @@ and does not perform a server-side authorization check tying the requesting user
 Additionally, resource IDs are predictable/enumerable (e.g., sequential or low entropy), which enables an attacker to discover valid IDs and craft requests referencing other users’ resources.
 
 
+STEPS TO RESPRODUCE:
+
+1. COPY the hashed ID
+2. IDENTIFY the hash type #MD5
+3. GENERATE a hash type with a number of choice close to the range of the vulnerable site.
+4. NOTICE the new user details and name.
+
+
 Suggested fixes / remediation:
 
 1. Enforce that the requesting /session is authorized to access the requested resource ID before returning any data
@@ -19,3 +27,5 @@ Suggested fixes / remediation:
 
 TOOLS:
 Browser, Cyberchef , hashid
+
+
