@@ -12,7 +12,7 @@ Additionally, resource IDs are predictable/enumerable (e.g., sequential or low e
 STEPS TO RESPRODUCE:
 
 1. COPY the hashed ID
-2. IDENTIFY the hash type #MD5
+2. IDENTIFY the hash type -> #MD5
 3. GENERATE a hash type with a number of choice close to the range of the vulnerable site.
 4. NOTICE the new user details and name.
 
@@ -26,6 +26,7 @@ Suggested fixes / remediation:
 5. Replace predictable IDs with cryptographically-unguessable identifiers (e.g., UUIDv4, random 128-bit tokens) and/or map user-visible IDs to internal IDs only accessible with proper auth.
 
 TOOLS:
-Browser, Cyberchef , hashid
+Client-developer tools , Cyberchef , hashid
 
+/* MD5 belongs in file verifications/checksums not necessarily PII hashing, same as sha-256. They are fast but not guranteed to maintain integrity. Use bcrypt, PBK...*/
 
