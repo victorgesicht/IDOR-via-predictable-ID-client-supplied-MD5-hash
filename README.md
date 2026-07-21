@@ -28,5 +28,5 @@ Suggested fixes / remediation:
 TOOLS:
 Client-developer tools , Cyberchef , hashid
 
-/* MD5 belongs in file verifications/checksums not necessarily PII hashing, same as sha-256. They are fast but not guranteed to maintain integrity. Use bcrypt, PBK...*/
+/* MD5 belongs in file verifications/checksums not necessarily PII hashing, same as sha-1. They are fast but not guranteed to maintain integrity. Use bcrypt, PBK...*/
 
